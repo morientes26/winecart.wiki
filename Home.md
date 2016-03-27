@@ -1,6 +1,1 @@
 Welcome to the winecart wiki!
-
-Test covered 
-<a href="https://codecov.io/github/morientes26/winecart?branch=master">
-  <img src="https://codecov.io/github/morientes26/winecart/coverage.svg?branch=master" alt="Coverage via Codecov" />
-</a>
